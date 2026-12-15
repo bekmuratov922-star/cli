@@ -12,7 +12,7 @@
   <header class="header">
     <div class="container nav">
       <a href="index.html" class="logo">Bektursun<span>.dev</span></a>
-      <button class="burger" id="burgerBtn">☰</button>
+      <button class="burger" id="burgerBtn" type="button">☰</button>
       <ul class="nav-links" id="navLinks">
         <li><a href="index.html" class="active">Главная</a></li>
         <li><a href="about.html">О себе</a></li>
@@ -24,52 +24,293 @@
 
   <main>
     <div class="container">
-      <!-- Первый экран (Hero) -->
+
+      <!-- 1. ПЕРВЫЙ ЭКРАН (HERO) -->
       <section class="hero">
         <div>
-          <span class="badge">Frontend & Web Development</span>
-          <h1 class="page-title">Создаю быстрые и современные <span class="gradient-text">веб-сайты</span></h1>
+          <span class="badge">Frontend &amp; Web Development</span>
+          <h1 class="page-title">Создаю быстрые и современные <span class="gradient-text">веб-сайты</span> под ключ</h1>
           <p class="subtitle">
-            Привет! Я веб-разработчик. Верстаю адаптивные интерфейсы, пишу чистый код на HTML, CSS и JavaScript, а также делюсь практическими уроками и проектами.
+            Привет! Я Бектурсун — веб-разработчик. Верстаю адаптивные интерфейсы, пишу чистый и понятный код на HTML, CSS и JavaScript, а также собираю практические уроки и шаблоны для обучения.
           </p>
           <div class="btn-group">
             <a href="projects.html" class="btn btn-primary">Смотреть проекты →</a>
-            <a href="contact.html" class="btn btn-outline">Связаться со мной</a>
+            <a href="contact.html" class="btn btn-outline">Обсудить задачу</a>
           </div>
         </div>
 
-        <!-- Декоративное окно с кодом -->
         <div class="code-card">
           <div class="code-dots">
             <span></span><span></span><span></span>
           </div>
           <pre><code><span class="c-purple">const</span> <span class="c-blue">developer</span> = {
   name: <span class="c-green">"Бектурсун"</span>,
-  role: <span class="c-green">"Web Developer"</span>,
-  stack: [<span class="c-yellow">"HTML"</span>, <span class="c-yellow">"CSS"</span>, <span class="c-yellow">"JS"</span>],
-  cleanCode: <span class="c-purple">true</span>,
-  sayHi() {
-    <span class="c-purple">return</span> <span class="c-green">"Готов к новым задачам!"</span>;
+  role: <span class="c-green">"Frontend Developer"</span>,
+  stack: [<span class="c-yellow">"HTML5"</span>, <span class="c-yellow">"CSS3"</span>, <span class="c-yellow">"JavaScript"</span>],
+  responsive: <span class="c-purple">true</span>,
+  createSite() {
+    <span class="c-purple">return</span> <span class="c-green">"Быстро, чисто и по делу!"</span>;
   }
 };</code></pre>
         </div>
       </section>
 
-      <!-- Карточки преимуществ -->
-      <section class="grid-3">
-        <div class="card">
-          <h3>⚡ Чистый и понятный код</h3>
-          <p>Использую семантическую вёрстку и понятную структуру файлов, чтобы проект легко развивался и поддерживался.</p>
-        </div>
-        <div class="card">
-          <h3>📱 100% Адаптивность</h3>
-          <p>Каждый сайт одинаково круто выглядит на больших мониторах, ноутбуках, планшетах и смартфонах.</p>
-        </div>
-        <div class="card">
-          <h3>📚 Уроки и практика</h3>
-          <p>Собираю полезные мини-проекты, шаблоны и разборы по веб-разработке для обучения и реальных задач.</p>
+      <!-- 2. СТАТИСТИКА -->
+      <section class="section">
+        <div class="stats-grid">
+          <div class="card stat-card">
+            <div class="stat-num gradient-text">10+</div>
+            <p>Учебных и личных проектов</p>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-num gradient-text">100%</div>
+            <p>Адаптация под смартфоны и ПК</p>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-num gradient-text">5+</div>
+            <p>Технологий в ежедневном стеке</p>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-num gradient-text">24/7</div>
+            <p>На связи в Telegram и по почте</p>
+          </div>
         </div>
       </section>
+
+      <!-- 3. ЧЕМ Я МОГУ ПОМОЧЬ (НАПРАВЛЕНИЯ) -->
+      <section class="section">
+        <div class="section-head">
+          <span class="badge">Направления</span>
+          <h2 class="section-title">Что я разрабатываю</h2>
+          <p class="subtitle">Делаю упор на скорость загрузки, аккуратную типографику и понятную структуру без лишнего мусора в коде.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>🚀 Лендинги и промо-страницы</h3>
+            <p>Одностраничные сайты для услуг, продуктов или мероприятий с акцентом на удобную подачу и заявки.</p>
+            <div class="tags">
+              <span class="tag">Адаптив</span>
+              <span class="tag">Быстрая загрузка</span>
+            </div>
+          </div>
+
+          <div class="card"><h3>🌐 Многостраничные сайты</h3>
+            <p>Полноценные сайты-визитки и портфолио с продуманной навигацией, формами и единым стилем.</p>
+            <div class="tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS Grid</span>
+              <span class="tag">JS</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>📚 Уроки и разборы кода</h3>
+            <p>Делюсь пошаговыми гайдами по вёрстке, Flexbox, Grid и работе с DOM на понятном языке.</p>
+            <div class="tags">
+              <span class="tag">Обучение</span>
+              <span class="tag">Практика</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. ИЗБРАННЫЕ РАБОТЫ (ПРЕВЬЮ) -->
+      <section class="section">
+        <div class="section-head">
+          <span class="badge">Портфолио</span>
+          <h2 class="section-title">Недавние работы и уроки</h2>
+          <p class="subtitle">Несколько примеров из каталога — остальные проекты и материалы можно посмотреть в разделе «Уроки / Проекты».</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card project-card">
+            <span class="badge">Проект</span>
+            <h3>Лендинг для кофейни</h3>
+            <p>Современный сайт с меню, карточками напитков, галереей и полной адаптацией под мобильные экраны.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS Grid</span>
+              <span class="tag">JS</span>
+            </div>
+            <a href="projects.html" class="card-link">Подробнее в проектах →</a>
+          </article>
+
+          <article class="card project-card">
+            <span class="badge">Проект</span>
+            <h3>Трекер задач (To-Do App)</h3>
+            <p>Интерактивное приложение на чистом JavaScript с сохранением списка в LocalStorage и фильтрацией.</p>
+            <div class="tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">DOM</span>
+              <span class="tag">LocalStorage</span>
+            </div>
+            <a href="projects.html" class="card-link">Подробнее в проектах →</a>
+          </article>
+
+          <article class="card project-card">
+            <span class="badge">Урок №1</span>
+            <h3>Основы Flexbox за 15 минут</h3>
+            <p>Понятный разбор выравнивания блоков, шапки сайта и адаптивных сеток без сложных хаков.</p>
+            <div class="tags">
+              <span class="tag">CSS</span>
+              <span class="tag">Flexbox</span>
+              <span class="tag">Гайд</span>
+            </div>
+            <a href="projects.html" class="card-link">Открыть урок →</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. КАК ПРОХОДИТ РАБОТА -->
+      <section class="section">
+        <div class="section-head">
+          <span class="badge">Процесс</span>
+          <h2 class="section-title">Как строится работа над сайтом</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card step-card">
+            <span class="step-num">01</span>
+            <div>
+              <h3>Обсуждение идеи и структуры</h3>
+              <p>Определяем, какие страницы и блоки нужны, какой стиль подойдёт лучше и какой результат ожидается.</p>
+            </div>
+          </div>
+
+          <div class="card step-card">
+            <span class="step-num">02</span>
+            <div>
+              <h3>Вёрстка и адаптация</h3>
+              <p>Пишу чистый HTML и CSS, настраиваю сетки и проверяю, чтобы сайт ровно смотрелся на телефоне и ноутбуке.</p>
+            </div>
+          </div>
+
+          <div class="card step-card">
+            <span class="step-num">03</span>
+            <div>
+              <h3>Интерактив на JavaScript</h3>
+              <p>Оживляю меню, фильтры, формы обратной связи и нужные сценарии взаимодействия с пользователем.</p>
+            </div>
+          </div><h3>🌐 Многостраничные сайты</h3>
+            <p>Полноценные сайты-визитки и портфолио с продуманной навигацией, формами и единым стилем.</p>
+            <div class="tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS Grid</span>
+              <span class="tag">JS</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>📚 Уроки и разборы кода</h3>
+            <p>Делюсь пошаговыми гайдами по вёрстке, Flexbox, Grid и работе с DOM на понятном языке.</p>
+            <div class="tags">
+              <span class="tag">Обучение</span>
+              <span class="tag">Практика</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. ИЗБРАННЫЕ РАБОТЫ (ПРЕВЬЮ) -->
+      <section class="section">
+        <div class="section-head">
+          <span class="badge">Портфолио</span>
+          <h2 class="section-title">Недавние работы и уроки</h2>
+          <p class="subtitle">Несколько примеров из каталога — остальные проекты и материалы можно посмотреть в разделе «Уроки / Проекты».</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card project-card">
+            <span class="badge">Проект</span>
+            <h3>Лендинг для кофейни</h3>
+            <p>Современный сайт с меню, карточками напитков, галереей и полной адаптацией под мобильные экраны.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS Grid</span>
+              <span class="tag">JS</span>
+            </div>
+            <a href="projects.html" class="card-link">Подробнее в проектах →</a>
+          </article>
+
+          <article class="card project-card">
+            <span class="badge">Проект</span>
+            <h3>Трекер задач (To-Do App)</h3>
+            <p>Интерактивное приложение на чистом JavaScript с сохранением списка в LocalStorage и фильтрацией.</p>
+            <div class="tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">DOM</span>
+              <span class="tag">LocalStorage</span>
+            </div>
+            <a href="projects.html" class="card-link">Подробнее в проектах →</a>
+          </article>
+
+          <article class="card project-card">
+            <span class="badge">Урок №1</span>
+            <h3>Основы Flexbox за 15 минут</h3>
+            <p>Понятный разбор выравнивания блоков, шапки сайта и адаптивных сеток без сложных хаков.</p>
+            <div class="tags">
+              <span class="tag">CSS</span>
+              <span class="tag">Flexbox</span>
+              <span class="tag">Гайд</span>
+            </div>
+            <a href="projects.html" class="card-link">Открыть урок →</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. КАК ПРОХОДИТ РАБОТА -->
+      <section class="section">
+        <div class="section-head">
+          <span class="badge">Процесс</span>
+          <h2 class="section-title">Как строится работа над сайтом</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card step-card">
+            <span class="step-num">01</span>
+            <div>
+              <h3>Обсуждение идеи и структуры</h3>
+              <p>Определяем, какие страницы и блоки нужны, какой стиль подойдёт лучше и какой результат ожидается.</p>
+            </div>
+          </div>
+
+          <div class="card step-card">
+            <span class="step-num">02</span>
+            <div>
+              <h3>Вёрстка и адаптация</h3>
+              <p>Пишу чистый HTML и CSS, настраиваю сетки и проверяю, чтобы сайт ровно смотрелся на телефоне и ноутбуке.</p>
+            </div>
+          </div>
+
+          <div class="card step-card">
+            <span class="step-num">03</span>
+            <div>
+              <h3>Интерактив на JavaScript</h3>
+              <p>Оживляю меню, фильтры, формы обратной связи и нужные сценарии взаимодействия с пользователем.</p>
+            </div>
+          </div><div class="card step-card">
+            <span class="step-num">04</span>
+            <div>
+              <h3>Публикация и передача кода</h3>
+              <p>Загружаю готовый проект на GitHub и деплою на хостинг (Vercel / GitHub Pages), чтобы сайт сразу открывался по ссылке.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. ФИНАЛЬНЫЙ ПРИЗЫВ К ДЕЙСТВИЮ (CTA) -->
+      <section class="section">
+        <div class="cta-box">
+          <h2>Нужен современный сайт или хочешь обсудить проект?</h2>
+          <p>Напиши мне в Telegram или через форму на странице контактов — разберём задачу и подберём решение.</p>
+          <div class="btn-group" style="justify-content: center;">
+            <a href="contact.html" class="btn btn-primary">Написать мне →</a>
+            <a href="about.html" class="btn btn-outline">Узнать больше обо мне</a>
+          </div>
+        </div>
+      </section>
+
     </div>
   </main>
 
