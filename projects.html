@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Уроки и Проекты — Bektursun.dev</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Bektursun<span>.dev</span></a>
+      <button class="burger" id="burgerBtn" type="button">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О себе</a></li>
+        <li><a href="projects.html" class="active">Уроки / Проекты</a></li>
+        <li><a href="contact.html">Контакты</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <span class="badge">Портфолио и обучение</span>
+      <h1 class="page-title">Мои <span class="gradient-text">уроки и проекты</span></h1>
+      <p class="subtitle">
+        Подборка готовых сайтов, практических заданий и полезных уроков по веб-разработке. Используй фильтр ниже для сортировки.
+      </p>
+
+      <div class="filters">
+        <button class="filter-btn active" type="button" data-filter="all">Все работы</button>
+        <button class="filter-btn" type="button" data-filter="project">Проекты</button>
+        <button class="filter-btn" type="button" data-filter="lesson">Уроки</button>
+      </div>
+
+      <div class="grid-3" id="projectsGrid">
+        <article class="card project-card" data-category="project">
+          <span class="badge">Проект</span>
+          <h3>Лендинг для кофейни</h3>
+          <p>Современный одностраничный сайт с меню, интерактивной галереей и адаптацией под мобильные устройства.</p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS Grid</span>
+            <span class="tag">JS</span>
+          </div>
+          <a href="#project-1" class="card-link">Открыть демо →</a>
+        </article>
+
+        <article class="card project-card" data-category="lesson">
+          <span class="badge">Урок №1</span>
+          <h3>Основы Flexbox за 15 минут</h3>
+          <p>Пошаговый разбор выравнивания элементов, создания шапки сайта и адаптивных карточек без костылей.</p>
+          <div class="tags">
+            <span class="tag">CSS</span>
+            <span class="tag">Flexbox</span>
+            <span class="tag">Гайд</span>
+          </div>
+          <a href="#lesson-1" class="card-link">Читать урок →</a>
+        </article>
+
+        <article class="card project-card" data-category="project">
+          <span class="badge">Проект</span>
+          <h3>Трекер задач (To-Do App)</h3>
+          <p>Веб-приложение на чистом JavaScript с сохранением задач в LocalStorage, фильтрацией и тёмной темой.</p>
+          <div class="tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">DOM</span>
+            <span class="tag">LocalStorage</span>
+          </div>
+          <a href="#project-2" class="card-link">Открыть демо →</a>
+        </article>
+
+        <article class="card project-card" data-category="lesson">
+          <span class="badge">Урок №2</span>
+          <h3>Работа с DOM в JavaScript</h3>
+          <p>Учимся обрабатывать клики, переключать классы, создавать модальные окна и валидировать формы.</p>
+          <div class="tags">
+            <span class="tag">JS</span>
+            <span class="tag">События</span>
+            <span class="tag">Практика</span>
+          </div>
+          <a href="#lesson-2" class="card-link">Читать урок →</a>
+        </article>
+
+        <article class="card project-card" data-category="project">
+          <span class="badge">Проект</span>
+          <h3>Сайт-визитка автосервиса</h3>
+          <p>Многостраничный сайт с прайс-листом услуг, картой проезда и формой онлайн-записи на ремонт.</p><div class="tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">Формы</span>
+          </div>
+          <a href="#project-3" class="card-link">Открыть демо →</a>
+        </article>
+
+        <article class="card project-card" data-category="lesson">
+          <span class="badge">Урок №3</span>
+          <h3>Адаптивная вёрстка и Media Queries</h3>
+          <p>Как правильно делать сайт удобным для телефонов с помощью медиа-запросов и гибких единиц измерения.</p>
+          <div class="tags">
+            <span class="tag">Responsive</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Mobile</span>
+          </div>
+          <a href="#lesson-3" class="card-link">Читать урок →</a>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Bektursun.dev — Все права защищены</span>
+      <span>Сделано на чистом HTML, CSS и JS</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

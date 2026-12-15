@@ -2,25 +2,84 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>Тест</title>
-  <style>
-    body {
-      background: #111;
-      color: #fff;
-      font-family: Arial, sans-serif;
-      padding: 40px;
-    }
-    .box {
-      background: #222;
-      padding: 20px;
-      border-radius: 8px;
-      margin-top: 16px;
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bektursun.dev — Веб-разработчик</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Сайт работает</h1>
-  <p>Если видишь этот текст — всё ок.</p>
-  <div class="box">Блок 1</div>
+
+  <!-- Навигация -->
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Bektursun<span>.dev</span></a>
+      <button class="burger" id="burgerBtn">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Главная</a></li>
+        <li><a href="about.html">О себе</a></li>
+        <li><a href="projects.html">Уроки / Проекты</a></li>
+        <li><a href="contact.html">Контакты</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- Первый экран (Hero) -->
+      <section class="hero">
+        <div>
+          <span class="badge">Frontend & Web Development</span>
+          <h1 class="page-title">Создаю быстрые и современные <span class="gradient-text">веб-сайты</span></h1>
+          <p class="subtitle">
+            Привет! Я веб-разработчик. Верстаю адаптивные интерфейсы, пишу чистый код на HTML, CSS и JavaScript, а также делюсь практическими уроками и проектами.
+          </p>
+          <div class="btn-group">
+            <a href="projects.html" class="btn btn-primary">Смотреть проекты →</a>
+            <a href="contact.html" class="btn btn-outline">Связаться со мной</a>
+          </div>
+        </div>
+
+        <!-- Декоративное окно с кодом -->
+        <div class="code-card">
+          <div class="code-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <pre><code><span class="c-purple">const</span> <span class="c-blue">developer</span> = {
+  name: <span class="c-green">"Бектурсун"</span>,
+  role: <span class="c-green">"Web Developer"</span>,
+  stack: [<span class="c-yellow">"HTML"</span>, <span class="c-yellow">"CSS"</span>, <span class="c-yellow">"JS"</span>],
+  cleanCode: <span class="c-purple">true</span>,
+  sayHi() {
+    <span class="c-purple">return</span> <span class="c-green">"Готов к новым задачам!"</span>;
+  }
+};</code></pre>
+        </div>
+      </section>
+
+      <!-- Карточки преимуществ -->
+      <section class="grid-3">
+        <div class="card">
+          <h3>⚡ Чистый и понятный код</h3>
+          <p>Использую семантическую вёрстку и понятную структуру файлов, чтобы проект легко развивался и поддерживался.</p>
+        </div>
+        <div class="card">
+          <h3>📱 100% Адаптивность</h3>
+          <p>Каждый сайт одинаково круто выглядит на больших мониторах, ноутбуках, планшетах и смартфонах.</p>
+        </div>
+        <div class="card">
+          <h3>📚 Уроки и практика</h3>
+          <p>Собираю полезные мини-проекты, шаблоны и разборы по веб-разработке для обучения и реальных задач.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Bektursun.dev — Все права защищены</span>
+      <span>Сделано на чистом HTML, CSS и JS</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

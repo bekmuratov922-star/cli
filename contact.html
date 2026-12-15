@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Bektursun.dev</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Bektursun<span>.dev</span></a>
+      <button class="burger" id="burgerBtn">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О себе</a></li>
+        <li><a href="projects.html">Уроки / Проекты</a></li>
+        <li><a href="contact.html" class="active">Контакты</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <span class="badge">Обратная связь</span>
+      <h1 class="page-title">Свяжитесь <span class="gradient-text">со мной</span></h1>
+      <p class="subtitle">
+        Есть идея для сайта, вопрос по урокам или предложение о сотрудничестве? Напишите через форму или в мессенджеры.
+      </p>
+
+      <div class="grid-2">
+        <!-- Форма обратной связи -->
+        <div class="card">
+          <h3 style="margin-bottom: 16px;">Отправить сообщение</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Ваше имя</label>
+              <input type="text" id="name" placeholder="Например, Азамат" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email или Telegram</label>
+              <input type="text" id="email" placeholder="@username или mail@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Сообщение</label>
+              <textarea id="message" rows="4" placeholder="Опишите вашу задачу или вопрос..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Отправить сообщение</button>
+            <p class="form-status" id="formStatus">✅ Сообщение успешно отправлено! Скоро отвечу.</p>
+          </form>
+        </div>
+
+        <!-- Прямые контакты -->
+        <div class="card" style="display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <h3 style="margin-bottom: 16px;">Прямые контакты</h3>
+            <p style="margin-bottom: 20px;">Отвечаю быстрее всего в Telegram и по электронной почте в течение дня.</p>
+
+            <div style="display: flex; flex-direction: column; gap: 14px;">
+              <div class="card" style="padding: 16px;">
+                <strong>📍 Локация:</strong>
+                <p>г. Ош, Кыргызстан (работаю удалённо по всему миру)</p>
+              </div>
+              <div class="card" style="padding: 16px;">
+                <strong>💬 Telegram:</strong>
+                <p>@bektursun_dev</p>
+              </div>
+              <div class="card" style="padding: 16px;">
+                <strong>📧 Email:</strong>
+                <p>hello@bektursun.dev</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Bektursun.dev — Все права защищены</span>
+      <span>Сделано на чистом HTML, CSS и JS</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
